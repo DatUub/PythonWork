@@ -99,12 +99,14 @@ elif examMark >= 40:
 else:
     print("F3")
     
+
 #Problem 7
 # Determine square root of 2, multiply it by itself and compare to
 # 2.0
 a = 2.0 ** 0.5
 print(a, a*a)
 print(a*a == 2.0) # This prints False as the output since a*a is 2.0000000000000004 which isn't exactly 2.0 due to floating point precision limitations.
+
 
 #Problem 8
 a = float(input("Side a: "))
